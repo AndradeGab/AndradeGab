@@ -15,7 +15,6 @@
 <h2 align="left">👨🏻‍💻 About Me:</h2>
 
 - :computer: Currently exploring CSS Space, going to explore Javascript soon.
-- :hourglass_flowing_sand: Exploring Google Cloud & Microsoft Azure
 - 🎮+ 📖 : I love to play and study in my free time.
 
 <h2 align="left">:heart: Let's get connected:</h2>
