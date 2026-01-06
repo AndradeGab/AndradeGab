@@ -14,7 +14,7 @@
   
 <h2 align="left">👨🏻‍💻 About Me:</h2>
 
-- :computer: Currently exploring CSS Space, going to explore Javascript soon.
+- :computer: Currently exploring JavaScript, I am currently seeking to specialize in this area. I am working on the "Projeto Globo" repository.
 - 🎮+ 📖 : I love to play and study in my free time.
 
 <h2 align="left">:heart: Let's get connected:</h2>
